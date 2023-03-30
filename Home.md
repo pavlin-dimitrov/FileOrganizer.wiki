@@ -1,6 +1,5 @@
-# Home
 
-Welcome to the FileOrganizer Wiki! Here you'll find detailed information on how to use and configure the application.
+## Welcome to the FileOrganizer Wiki! Here you'll find detailed information on how to use and configure the application.
 
 
 ## Getting Started
